@@ -318,10 +318,10 @@ in
     };
 
     httpd.virtualHost = {
-      hostName = "wiki.ftc25671.com";
+      hostName = "info.ftc25671.com";
 
       serverAliases = [
-        "www.wiki.ftc25671.com"
+        "www.info.ftc25671.com"
         "127.0.0.1"
       ];
 
@@ -411,8 +411,8 @@ wfLoadExtension( 'Nuke' );
 wfLoadExtension( 'Scribunto' );
 
 $wgLogos = [
-  '1x' => 'https://wiki.ftc25671.com/images/thumb/a/a0/Logo.webp/450px-Logo.webp.png',
-  'icon' => 'https://wiki.ftc25671.com/images/thumb/a/a0/Logo.webp/450px-Logo.webp.png'
+  '1x' => 'https://info.ftc25671.com/images/thumb/a/a0/Logo.webp/450px-Logo.webp.png',
+  'icon' => 'https://info.ftc25671.com/images/thumb/a/a0/Logo.webp/450px-Logo.webp.png'
 ];
 
 $wgVector2022LogoDimensions = [
@@ -541,7 +541,7 @@ if ( isset( $_SERVER['HTTP_HOST'] ) &&
 ) {
   $wgServer = "http://ftc25woc5kjvm3llabonsinjnsrch44x7huzd3kkm4upb33qqapbwzid.onion";
 } else {
-  $wgServer = "https://wiki.ftc25671.com";
+  $wgServer = "https://info.ftc25671.com";
 }
 
 # Markdown hook (your existing code, kept)
@@ -768,10 +768,10 @@ $wgHooks['ParserFirstCallInit'][] = function ( $parser ) {
 	    }; 
             
 
-		       "wiki.ftc25671.com" = {
-	  hostName = "wiki.ftc25671.com";
+		       "info.ftc25671.com" = {
+	  hostName = "info.ftc25671.com";
 	  listen = [ { port = 8086; } ];
-	  serverAliases = [ "www.wiki.ftc25671.com" "127.0.0.1" ];
+	  serverAliases = [ "www.info.ftc25671.com" "127.0.0.1" ];
 	  adminAddr = "ribsai@outlook.com";
 	  enableACME = false;
 	  forceSSL = false;
