@@ -453,7 +453,7 @@ $wgCaptchaQuestions[] = [
   'answer' => 'First Tech Challenge'
 ];
 $wgCaptchaQuestions[] = [
-   'question' => 'What year did we disolve?'
+   'question' => 'What year did we disolve?',
    'answer' => '2026'
 ];
 
