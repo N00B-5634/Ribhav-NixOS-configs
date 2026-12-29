@@ -26,7 +26,6 @@ in
  };
   networking.firewall.allowedTCPPorts = [
     22
-    3389
     7681
     80
     4533
@@ -453,6 +452,10 @@ $wgCaptchaQuestions[] = [
   'question' => 'What program of FIRST do we partake in? (Must be spelled out)',
   'answer' => 'First Tech Challenge'
 ];
+$wgCaptchaQuestions[] = [
+   'question' => 'What year did we disolve?'
+   'answer' => '2026'
+];
 
 $wgCaptchaTriggers['edit']          = true;
 $wgCaptchaTriggers['create']        = true;
@@ -595,15 +598,6 @@ $wgHooks['ParserFirstCallInit'][] = function ( $parser ) {
 		 };
 
 
- systemd.services.status-page = {
-  wantedBy = [ "multi-user.target" ];
-  after = [ "network.target" ];
-
-  serviceConfig = {
-    ExecStart = "${pkgs.python3}/bin/python3 -m http.server 3001 --directory /var/www/status";
-    Restart = "always";
-   };
- }; 
   services.mysql = {
     enable = true;
     package = pkgs.mariadb;
@@ -761,9 +755,6 @@ $wgHooks['ParserFirstCallInit'][] = function ( $parser ) {
 		SSLProxyVerify none
 		SSLProxyCheckPeerName off
 		ProxyPreserveHost On
-
-		ProxyPass "/haiku-api/" "https://depot.haiku-os.org/"
-		ProxyPassReverse "/haiku-api/" "https://depot.haiku-os.org/"
 	      '';
 	    }; 
             
